@@ -14605,6 +14605,191 @@
     "in_lockup_db": false
   },
   {
+    "name": "유캐스트",
+    "stock_code": "0175C0",
+    "market": "KOSDAQ",
+    "listing_date": "2026-11-30",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 19000,
+    "offer_amount": 15200000000,
+    "allocations": [
+      {
+        "broker": "유진투자증권",
+        "ratio": 0.95,
+        "amount": 14440000000
+      },
+      {
+        "broker": "신영증권",
+        "ratio": 0.05,
+        "amount": 760000000
+      }
+    ],
+    "alloc_src": "증권신고서 인수인 표(인수금액)",
+    "lead_managers": [
+      "유진투자증권"
+    ],
+    "lead_src": "KIND 상장주선인(단독)",
+    "kind_sponsors": [
+      "유진투자증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": "20261117000116",
+    "in_lockup_db": false
+  },
+  {
+    "name": "엠비디",
+    "stock_code": "498150",
+    "market": "KOSDAQ",
+    "listing_date": "2026-11-24",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 7000,
+    "offer_amount": 14000000000,
+    "allocations": [
+      {
+        "broker": "하나증권",
+        "ratio": 1.0,
+        "amount": 14000000000
+      }
+    ],
+    "alloc_src": "증권신고서 인수인 표(인수금액)",
+    "lead_managers": [
+      "하나증권"
+    ],
+    "lead_src": "증권신고서",
+    "kind_sponsors": [
+      "하나증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": "20261015000329",
+    "in_lockup_db": false
+  },
+  {
+    "name": "하나에어로",
+    "stock_code": "271160",
+    "market": "KOSDAQ",
+    "listing_date": "2026-11-20",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 5700,
+    "offer_amount": 25080000000,
+    "allocations": [
+      {
+        "broker": "IBK투자증권",
+        "ratio": 1.0,
+        "amount": 25080000000
+      }
+    ],
+    "alloc_src": "주관사 단독(인수인 표 미확인)",
+    "lead_managers": [
+      "IBK투자증권"
+    ],
+    "lead_src": "KIND 상장주선인(단독)",
+    "kind_sponsors": [
+      "IBK투자증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": null,
+    "in_lockup_db": false
+  },
+  {
+    "name": "에이엘로봇",
+    "stock_code": "471800",
+    "market": "KOSDAQ",
+    "listing_date": "2026-11-18",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 17600,
+    "offer_amount": 42240000000,
+    "allocations": [
+      {
+        "broker": "대신증권",
+        "ratio": 1.0,
+        "amount": 42240000000
+      }
+    ],
+    "alloc_src": "증권신고서 인수인 표(인수금액)",
+    "lead_managers": [
+      "대신증권"
+    ],
+    "lead_src": "증권신고서",
+    "kind_sponsors": [
+      "대신증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": "20261012000490",
+    "in_lockup_db": false
+  },
+  {
+    "name": "옵토닉스",
+    "stock_code": "493260",
+    "market": "KOSDAQ",
+    "listing_date": "2026-11-17",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 12000,
+    "offer_amount": 26400000000,
+    "allocations": [
+      {
+        "broker": "한국투자증권",
+        "ratio": 1.0,
+        "amount": 26400000000
+      }
+    ],
+    "alloc_src": "증권신고서 인수인 표(인수금액)",
+    "lead_managers": [
+      "한국투자증권"
+    ],
+    "lead_src": "증권신고서",
+    "kind_sponsors": [
+      "한국투자증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": "20260929000347",
+    "in_lockup_db": false
+  },
+  {
+    "name": "영광와이케이엠씨",
+    "stock_code": "345290",
+    "market": "KOSDAQ",
+    "listing_date": "2026-11-16",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 11000,
+    "offer_amount": 25300000000,
+    "allocations": [
+      {
+        "broker": "대신증권",
+        "ratio": 1.0,
+        "amount": 25300000000
+      }
+    ],
+    "alloc_src": "증권신고서 인수인 표(인수금액)",
+    "lead_managers": [
+      "대신증권"
+    ],
+    "lead_src": "증권신고서",
+    "kind_sponsors": [
+      "대신증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": "20261008000649",
+    "in_lockup_db": false
+  },
+  {
     "name": "넥스아이",
     "stock_code": "493410",
     "market": "KOSDAQ",
@@ -14626,13 +14811,13 @@
     "lead_managers": [
       "한국투자증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "한국투자증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261030000472",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20261016000268",
+    "in_lockup_db": true
   },
   {
     "name": "바로팜",
@@ -14656,13 +14841,13 @@
     "lead_managers": [
       "미래에셋증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "미래에셋증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261030000406",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20261015000345",
+    "in_lockup_db": true
   },
   {
     "name": "동원파츠",
@@ -14686,13 +14871,13 @@
     "lead_managers": [
       "삼성증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "삼성증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261030000114",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20261023000331",
+    "in_lockup_db": true
   },
   {
     "name": "아이엠스팩1호",
@@ -14746,13 +14931,13 @@
     "lead_managers": [
       "대신증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "대신증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261021000370",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20261020000144",
+    "in_lockup_db": true
   },
   {
     "name": "래블업",
@@ -14866,13 +15051,13 @@
     "lead_managers": [
       "미래에셋증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "미래에셋증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261020000365",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20261008000310",
+    "in_lockup_db": true
   },
   {
     "name": "크리에이츠",
@@ -14896,13 +15081,13 @@
     "lead_managers": [
       "삼성증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "삼성증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261019000286",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20260928000196",
+    "in_lockup_db": true
   },
   {
     "name": "티앤이코리아",
@@ -14926,13 +15111,13 @@
     "lead_managers": [
       "신한투자증권"
     ],
-    "lead_src": "KIND 상장주선인(단독)",
+    "lead_src": "증권신고서",
     "kind_sponsors": [
       "신한투자증권"
     ],
     "co_managers": [],
-    "prospectus_rcept_no": "20261016000162",
-    "in_lockup_db": false
+    "prospectus_rcept_no": "20260923000255",
+    "in_lockup_db": true
   },
   {
     "name": "에스케이증권제14호기업인수목적",
@@ -15054,18 +15239,17 @@
     ],
     "alloc_src": "증권신고서 인수인 표(인수금액)",
     "lead_managers": [
-      "미래에셋증권"
+      "미래에셋증권",
+      "삼성증권"
     ],
-    "lead_src": "증권신고서",
+    "lead_src": "KIND 상장주선인(역할 미확인)",
     "kind_sponsors": [
       "미래에셋증권",
       "삼성증권"
     ],
-    "co_managers": [
-      "삼성증권"
-    ],
-    "prospectus_rcept_no": "20260929000656",
-    "in_lockup_db": true
+    "co_managers": [],
+    "prospectus_rcept_no": "20261006000451",
+    "in_lockup_db": false
   },
   {
     "name": "멜콘",

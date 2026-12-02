@@ -1,10 +1,6 @@
 {
-  "price_date": "2026-11-13",
+  "price_date": "2026-12-02",
   "price_src": "네이버 금융",
-  "companies": 2768,
-  "fetched_at": "2026-11-13 10:55",
-  "db_price_date": "2026-11-11",
-  "updated": 2651,
-  "added": 0,
-  "ipo_added": 1
+  "companies": 2770,
+  "fetched_at": "2026-12-02 15:18"
 }
