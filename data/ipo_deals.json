@@ -14605,6 +14605,96 @@
     "in_lockup_db": false
   },
   {
+    "name": "우리투자제1호스팩",
+    "stock_code": "0227D0",
+    "market": "KOSDAQ",
+    "listing_date": "2026-12-14",
+    "listing_type": "신규상장",
+    "is_spac": true,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 2000,
+    "offer_amount": 13000000000,
+    "allocations": [
+      {
+        "broker": "우리투자증권",
+        "ratio": 1.0,
+        "amount": 13000000000
+      }
+    ],
+    "alloc_src": "주관사 단독(전량)",
+    "lead_managers": [
+      "우리투자증권"
+    ],
+    "lead_src": "KIND 상장주선인(단독)",
+    "kind_sponsors": [
+      "우리투자증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": null,
+    "in_lockup_db": false
+  },
+  {
+    "name": "엔키화이트햇",
+    "stock_code": "0091L0",
+    "market": "KOSDAQ",
+    "listing_date": "2026-12-11",
+    "listing_type": "신규상장",
+    "is_spac": false,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 16500,
+    "offer_amount": 28050000000,
+    "allocations": [
+      {
+        "broker": "신영증권",
+        "ratio": 1.0,
+        "amount": 28050000000
+      }
+    ],
+    "alloc_src": "증권신고서 인수인 표(인수금액)",
+    "lead_managers": [
+      "신영증권"
+    ],
+    "lead_src": "KIND 상장주선인(단독)",
+    "kind_sponsors": [
+      "신영증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": "20261130001208",
+    "in_lockup_db": false
+  },
+  {
+    "name": "신영스팩12호",
+    "stock_code": "0231Y0",
+    "market": "KOSDAQ",
+    "listing_date": "2026-12-03",
+    "listing_type": "신규상장",
+    "is_spac": true,
+    "is_reit": false,
+    "secu": "주권",
+    "offer_price": 2000,
+    "offer_amount": 12500000000,
+    "allocations": [
+      {
+        "broker": "신영증권",
+        "ratio": 1.0,
+        "amount": 12500000000
+      }
+    ],
+    "alloc_src": "주관사 단독(전량)",
+    "lead_managers": [
+      "신영증권"
+    ],
+    "lead_src": "KIND 상장주선인(단독)",
+    "kind_sponsors": [
+      "신영증권"
+    ],
+    "co_managers": [],
+    "prospectus_rcept_no": null,
+    "in_lockup_db": false
+  },
+  {
     "name": "유캐스트",
     "stock_code": "0175C0",
     "market": "KOSDAQ",
